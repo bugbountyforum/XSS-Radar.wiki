@@ -1,5 +1,3 @@
-# Cross-site scripting (XSS)
-
 Cross-site scripting (XSS) is a form of client-side code injection wherein one can execute malicious scripts into a page. XSS exists whenever input can be interpreted as code. In order to prevent XSS all input should be escaped server-side.
 
 Cross-site scripting can be divided into 4 main categories:
