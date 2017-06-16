@@ -1,5 +1,3 @@
-# FAQ
-
 ## Can I use my own payloads?
 
 Yes, you can add your own payloads in [extension/src/payloads](https://github.com/bugbountyforum/XSS-Radar/tree/master/extension/src/payloads).
